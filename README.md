@@ -37,7 +37,7 @@ https://github.com/user-attachments/assets/c01023b1-c581-410f-bee4-2b8ef47a3883
 
  **Clone the repository**
    ```bash
-   git clone https://github.com/tabrez-nitr/Notes-Gini.git
+  git clone https://github.com/tanmaya-456/Notes-Gini.git
    cd Notes-Gini
    npm i
    npm run dev
